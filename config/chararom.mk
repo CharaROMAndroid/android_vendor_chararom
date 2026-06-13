@@ -51,14 +51,6 @@ PRODUCT_PACKAGES += \
     OmniStyle \
     ThemeStore
 
-ifneq ($(TARGET_DISABLE_MATLOG),true)
-PRODUCT_PACKAGES += \
-    MatLog
-
-# Enable kernel buffer for Matlog
-PRODUCT_SYSTEM_EXT_PROPERTIES += \
-    ro.logd.kernel=true
-endif
 
 # DeviceAsWebcam
 ifeq ($(TARGET_BUILD_DEVICE_AS_WEBCAM), true)
