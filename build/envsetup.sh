@@ -1021,8 +1021,8 @@ function build_kernel() {
 }
 
 function generate_host_overrides() {
-    export BUILD_USERNAME=android-build
-    export BUILD_HOSTNAME=$(openssl rand -hex 6)
+    export BUILD_USERNAME=chara
+    export BUILD_HOSTNAME="chocolate"
     echo "BUILD_USERNAME=$BUILD_USERNAME"
     echo "BUILD_HOSTNAME=$BUILD_HOSTNAME"
 }
