@@ -49,7 +49,8 @@ PRODUCT_PACKAGES += \
     LMOFreeformSidebar \
     OmniJaws \
     OmniStyle \
-    ThemeStore
+    ThemeStore \
+    F-DroidPrivilegedExtension\
 
 
 # DeviceAsWebcam
