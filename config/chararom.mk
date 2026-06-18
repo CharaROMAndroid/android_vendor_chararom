@@ -50,7 +50,7 @@ PRODUCT_PACKAGES += \
     OmniJaws \
     OmniStyle \
     ThemeStore \
-    F-DroidPrivilegedExtension\
+    #F-DroidPrivilegedExtension\
 
 
 # DeviceAsWebcam
