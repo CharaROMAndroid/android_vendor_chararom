@@ -48,7 +48,9 @@ PRODUCT_PACKAGES += \
     OmniJaws \
     OmniStyle \
     Sandbox \
-    ThemeStore
+    ThemeStore \
+    CaptiveServerOverlay \
+    #F-DroidPrivilegedExtension\
 
 # DeviceAsWebcam
 ifeq ($(TARGET_BUILD_DEVICE_AS_WEBCAM), true)
