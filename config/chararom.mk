@@ -49,6 +49,7 @@ PRODUCT_PACKAGES += \
     OmniJaws \
     OmniStyle \
     ThemeStore \
+    CaptiveServerOverlay \
     #F-DroidPrivilegedExtension\
 
 # DeviceAsWebcam
