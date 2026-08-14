@@ -50,7 +50,9 @@ PRODUCT_PACKAGES += \
     Sandbox \
     ThemeStore \
     CaptiveServerOverlay \
-    #F-DroidPrivilegedExtension\
+    F-DroidPrivilegedExtension \
+    EmergencyButton \
+    TriggerResponse \
 
 # DeviceAsWebcam
 ifeq ($(TARGET_BUILD_DEVICE_AS_WEBCAM), true)
