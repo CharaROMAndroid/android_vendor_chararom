@@ -50,7 +50,9 @@ PRODUCT_PACKAGES += \
     OmniStyle \
     ThemeStore \
     CaptiveServerOverlay \
-    #F-DroidPrivilegedExtension\
+    F-DroidPrivilegedExtension \
+    EmergencyButton \
+    TriggerResponse \
 
 # DeviceAsWebcam
 ifeq ($(TARGET_BUILD_DEVICE_AS_WEBCAM), true)
