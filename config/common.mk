@@ -281,6 +281,7 @@ ifneq ($(TARGET_BUILD_VARIANT),user)
 ifeq ($(TARGET_BUILD_VARIANT),eng)
 PRODUCT_PACKAGES += \
     adb_root
+ifeq ($(TARGET_BUILD_VARIANT),eng)
 ifeq ($(WITH_SU),true)
 PRODUCT_PACKAGES += \
     su
