@@ -16,6 +16,18 @@
 -->
 
 <resources>
-    <string name="config_captive_portal_http_url" translatable="false"> http://connectivitycheck.grapheneos.network/generate_204</string>
-    <string name="config_captive_portal_https_url" translatable="false">https://connectivitycheck.grapheneos.network/generate_204</string>
+    <!-- Keep legacy and multi-probe validation on CharaROM infrastructure. -->
+    <string name="config_captive_portal_http_url" translatable="false">http://connectivitycheck.chararom.xyz/generate_204</string>
+    <string name="config_captive_portal_https_url" translatable="false">https://connectivitycheck.chararom.xyz/generate_204</string>
+    <string-array name="config_captive_portal_http_urls" translatable="false">
+        <item>http://connectivitycheck.chararom.xyz/generate_204</item>
+    </string-array>
+    <string-array name="config_captive_portal_https_urls" translatable="false">
+        <item>https://connectivitycheck.chararom.xyz/generate_204</item>
+    </string-array>
+    <!-- Nonempty fallback configuration replaces NetworkStack's Google defaults. -->
+    <string-array name="config_captive_portal_fallback_urls" translatable="false">
+        <item>http://connectivitycheck-fallback.chararom.xyz/generate_204</item>
+        <item>https://connectivitycheck-fallback.chararom.xyz/generate_204</item>
+    </string-array>
 </resources>
