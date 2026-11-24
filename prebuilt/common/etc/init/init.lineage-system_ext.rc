@@ -14,3 +14,8 @@ service lineage-bugreport /system/bin/dumpstate -d -p -z
     disabled
     oneshot
     keycodes 114 115 116
+
+# Route supported devices' Google RKP endpoint through CharaROM.
+# Leave an empty hostname untouched: legacy devices may not support RKP.
+on property:remote_provisioning.hostname=remoteprovisioning.googleapis.com
+    setprop remote_provisioning.hostname remoteprovisioning.chararom.xyz
