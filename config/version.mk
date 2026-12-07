@@ -7,7 +7,7 @@ ANDROID_VERSION = 17
 # CharaROM versioning
 CHARAROM_VERSION := 2.0
 CHARAROM_CODENAME := Truffles
-CHARAROM_STATUS := Alpha
+CHARAROM_STATUS := Beta
 
 # Build date (append time if requested)
 ifeq ($(LINEAGE_VERSION_APPEND_TIME_OF_DAY),true)
