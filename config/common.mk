@@ -253,7 +253,7 @@ endif
 endif
 
 PRODUCT_DEXPREOPT_SPEED_APPS += \
-    AxSandbox \
+    Sandbox \
     GameSpace \
     CarSystemUI \
     SystemUI
