@@ -79,9 +79,6 @@ PRODUCT_ARTIFACT_PATH_REQUIREMENT_ALLOWED_LIST += \
     system/bin/backuptool_ab.sh \
     system/bin/backuptool_ab.functions \
     system/bin/backuptool_postinstall.sh
-
-PRODUCT_PRODUCT_PROPERTIES += \
-    ro.ota.allow_downgrade=true
 endif
 
 # Lineage-specific broadcast actions whitelist
