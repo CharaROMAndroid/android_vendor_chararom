@@ -115,6 +115,10 @@ get_block_for_mount_point() {
   grep -v "^#" /etc/recovery.fstab | grep "[[:blank:]]$1[[:blank:]]" | tail -n1 | tr -s [:blank:] ' ' | cut -d' ' -f1
 }
 
+get_fstype_for_mount_point() {
+  grep -v "^#" /etc/recovery.fstab | grep "[[:blank:]]$1[[:blank:]]" | tail -n1 | tr -s [:blank:] ' ' | cut -d' ' -f3
+}
+
 find_block() {
   local name="$1"
   local fstab_entry=$(get_block_for_mount_point "/$name")
@@ -161,7 +165,13 @@ mount_extra() {
     if [ -e "$blk_dev" ]; then
       [ "$DYNAMIC_PARTITIONS" = "true" ] && blockdev --setrw "$blk_dev"
       mkdir -p "$mnt_point"
-      mount -o rw "$blk_dev" "$mnt_point"
+      fs_type=$(get_fstype_for_mount_point "$mnt_point")
+      if [ -n "$fs_type" ]; then
+        mount -t "$fs_type" -o rw "$blk_dev" "$mnt_point"
+      else
+        mount -o rw "$blk_dev" "$mnt_point" || \
+          for t in ext4 erofs f2fs; do mount -t $t -o rw "$blk_dev" "$mnt_point" 2>/dev/null && break; done
+      fi
     fi
   done
 }
